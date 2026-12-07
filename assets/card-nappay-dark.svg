@@ -1,38 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="176" viewBox="0 0 320 176" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="492" height="176" viewBox="0 0 492 176" fill="none">
   <defs>
-    <clipPath id="cClip_nappay">
-      <rect x="0.5" y="0.5" width="319" height="175" rx="14"/>
+    <linearGradient id="top_nappay" x1="0" y1="0" x2="492" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.25"/>
+    </linearGradient>
+    <radialGradient id="gl_nappay" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip_nappay">
+      <rect x="0.5" y="0.5" width="491" height="175" rx="15"/>
     </clipPath>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
       .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
     </style>
   </defs>
-  <g clip-path="url(#cClip_nappay)">
-    <rect width="320" height="176" fill="#161b22"/>
-    <rect x="0" y="0" width="320" height="3" fill="#0ea5e9"/>
+  <g clip-path="url(#clip_nappay)">
+    <rect width="492" height="176" fill="#0e1422"/>
+    <circle cx="465" cy="18" r="110" fill="url(#gl_nappay)"/>
+    <rect x="0" y="0" width="492" height="3" fill="url(#top_nappay)"/>
 
-    <rect x="22" y="20" width="40" height="40" rx="10" fill="#0c2d48"/>
-    <g transform="translate(30, 28)">
+    <!-- Icon Emblem -->
+    <rect x="24" y="20" width="44" height="44" rx="11" fill="#082438" stroke="#0ea5e9" stroke-opacity="0.35" stroke-width="1"/>
+    <g transform="translate(34, 30)">
       <path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" stroke="#0ea5e9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
 
-    <text x="74" y="37" class="sans" font-size="17" font-weight="700" fill="#f0f6fc">nappay.vn</text>
-    <text x="74" y="55" class="sans" font-size="12" font-weight="600" fill="#0ea5e9">Payment Gateway &amp; Automation</text>
-    <text x="296" y="38" text-anchor="end" class="sans" font-size="15" font-weight="600" fill="#8b949e">↗</text>
+    <!-- Title & Subtitle -->
+    <text x="82" y="38" class="sans" font-size="18.5" font-weight="800" fill="#f8fafc" letter-spacing="-0.2">nappay.vn</text>
+    <text x="82" y="57" class="sans" font-size="12.5" font-weight="600" fill="#0ea5e9">Automated Payment Gateway &amp; VietQR Network</text>
 
-    <line x1="22" y1="74" x2="298" y2="74" stroke="#21262d" stroke-width="1"/>
+    <!-- Live Pill & Arrow -->
+    <rect x="365" y="22" width="75" height="22" rx="11" fill="#082438" stroke="#0ea5e9" stroke-opacity="0.4" stroke-width="1"/>
+    <circle cx="377" cy="33" r="3" fill="#0ea5e9"/>
+    <text x="386" y="36.5" class="mono" font-size="10" font-weight="700" fill="#38bdf8">FINTECH</text>
+    <text x="468" y="39" text-anchor="end" class="sans" font-size="17" font-weight="700" fill="#94a3b8">↗</text>
 
-    <text x="22" y="96" class="sans" font-size="12.5" fill="#c9d1d9">Automated banking reconciliation, VietQR</text>
-    <text x="22" y="114" class="sans" font-size="12.5" fill="#c9d1d9">callbacks &amp; high-speed webhook APIs.</text>
+    <line x1="24" y1="77" x2="468" y2="77" stroke="#1b2436" stroke-width="1"/>
 
-    <rect x="22" y="136" width="93" height="22" rx="6" fill="#1f2937" stroke="#30363d" stroke-width="1"/>
-<text x="68.5" y="150.5" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#c9d1d9">Payment API</text>
-<rect x="122" y="136" width="62" height="22" rx="6" fill="#1f2937" stroke="#30363d" stroke-width="1"/>
-<text x="153.0" y="150.5" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#c9d1d9">VietQR</text>
-<rect x="191" y="136" width="79" height="22" rx="6" fill="#1f2937" stroke="#30363d" stroke-width="1"/>
-<text x="230.5" y="150.5" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#c9d1d9">Real-time</text>
+    <!-- Description -->
+    <text x="24" y="99" class="sans" font-size="13" fill="#cbd5e1">Instant VietQR settlement, automated bank reconciliation,</text>
+    <text x="24" y="118" class="sans" font-size="13" fill="#cbd5e1">merchant payment APIs &amp; zero-lag transaction ledgers.</text>
+
+    <!-- Tech Pills -->
+    <rect x="24.0" y="134" width="126.0" height="24" rx="6" fill="#151f32" stroke="#293548" stroke-width="1"/>
+<text x="87.0" y="149.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#cbd5e1">Payment Gateway</text>
+<rect x="158.0" y="134" width="66.0" height="24" rx="6" fill="#151f32" stroke="#293548" stroke-width="1"/>
+<text x="191.0" y="149.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#cbd5e1">VietQR</text>
+<rect x="232.0" y="134" width="82.8" height="24" rx="6" fill="#151f32" stroke="#293548" stroke-width="1"/>
+<text x="273.4" y="149.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#cbd5e1">Real-time</text>
+<rect x="322.8" y="134" width="104.4" height="24" rx="6" fill="#151f32" stroke="#293548" stroke-width="1"/>
+<text x="375.0" y="149.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#cbd5e1">Merchant API</text>
 
   </g>
-  <rect x="0.5" y="0.5" width="319" height="175" rx="14" stroke="#30363d" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="491" height="175" rx="15" stroke="#263248" stroke-width="1"/>
 </svg>

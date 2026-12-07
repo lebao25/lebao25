@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="492" height="176" viewBox="0 0 492 176" fill="none">
+  <defs>
+    <linearGradient id="top_thueapi" x1="0" y1="0" x2="492" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0.25"/>
+    </linearGradient>
+    <radialGradient id="gl_thueapi" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip_thueapi">
+      <rect x="0.5" y="0.5" width="491" height="175" rx="15"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+  <g clip-path="url(#clip_thueapi)">
+    <rect width="492" height="176" fill="#0e1422"/>
+    <circle cx="465" cy="18" r="110" fill="url(#gl_thueapi)"/>
+    <rect x="0" y="0" width="492" height="3" fill="url(#top_thueapi)"/>
+
+    <!-- Icon Emblem -->
+    <rect x="24" y="20" width="44" height="44" rx="11" fill="#261a06" stroke="#f59e0b" stroke-opacity="0.35" stroke-width="1"/>
+    <g transform="translate(34, 30)">
+      <circle cx="12" cy="12" r="3" stroke="#f59e0b" stroke-width="2"/><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+    </g>
+
+    <!-- Title & Subtitle -->
+    <text x="82" y="38" class="sans" font-size="18.5" font-weight="800" fill="#f8fafc" letter-spacing="-0.2">thueapi.pro</text>
+    <text x="82" y="57" class="sans" font-size="12.5" font-weight="600" fill="#f59e0b">Enterprise API Rental &amp; Banking Automation</text>
+
+    <!-- Live Pill & Arrow -->
+    <rect x="365" y="22" width="75" height="22" rx="11" fill="#291c05" stroke="#f59e0b" stroke-opacity="0.4" stroke-width="1"/>
+    <circle cx="377" cy="33" r="3" fill="#f59e0b"/>
+    <text x="386" y="36.5" class="mono" font-size="10" font-weight="700" fill="#fbbf24">API HUB</text>
+    <text x="468" y="39" text-anchor="end" class="sans" font-size="17" font-weight="700" fill="#94a3b8">↗</text>
+
+    <line x1="24" y1="77" x2="468" y2="77" stroke="#1b2436" stroke-width="1"/>
+
+    <!-- Description -->
+    <text x="24" y="99" class="sans" font-size="13" fill="#cbd5e1">High-concurrency API gateway for real-time banking sync,</text>
+    <text x="24" y="118" class="sans" font-size="13" fill="#cbd5e1">automated webhooks, developer keys &amp; instant callbacks.</text>
+
+    <!-- Tech Pills -->
+    <rect x="24.0" y="134" width="118.8" height="24" rx="6" fill="#151f32" stroke="#293548" stroke-width="1"/>
+<text x="83.4" y="149.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#cbd5e1">REST / Webhook</text>
+<rect x="150.8" y="134" width="75.6" height="24" rx="6" fill="#151f32" stroke="#293548" stroke-width="1"/>
+<text x="188.6" y="149.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#cbd5e1">High-TPS</text>
+<rect x="234.4" y="134" width="104.4" height="24" rx="6" fill="#151f32" stroke="#293548" stroke-width="1"/>
+<text x="286.6" y="149.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#cbd5e1">Go / Node.js</text>
+<rect x="346.8" y="134" width="82.8" height="24" rx="6" fill="#151f32" stroke="#293548" stroke-width="1"/>
+<text x="388.2" y="149.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#cbd5e1">Auto-Sync</text>
+
+  </g>
+  <rect x="0.5" y="0.5" width="491" height="175" rx="15" stroke="#263248" stroke-width="1"/>
+</svg>
