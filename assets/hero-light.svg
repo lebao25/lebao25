@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" fill="none">
+  <defs>
+    <linearGradient id="accentTop" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="220" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#e5e7eb" opacity="0.75"/>
+    </pattern>
+    <clipPath id="heroClip">
+      <rect x="0.5" y="0.5" width="999" height="259" rx="16"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes blinkCursor {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      .pulse { animation: pulseDot 2.2s ease-in-out infinite; }
+      .blink { animation: blinkCursor 1.1s step-end infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#heroClip)">
+    <rect width="1000" height="260" fill="#ffffff"/>
+    <rect width="1000" height="260" fill="url(#dotGrid)"/>
+    <circle cx="880" cy="40" r="220" fill="url(#glow1)"/>
+    <circle cx="140" cy="240" r="200" fill="url(#glow2)"/>
+    <rect x="0" y="0" width="1000" height="3" fill="url(#accentTop)"/>
+
+    <!-- Left Status Pill -->
+    <rect x="38" y="30" width="256" height="26" rx="13" fill="#dcfce7" stroke="#86efac" stroke-width="1"/>
+    <circle cx="54" cy="43" r="4" fill="#22c55e" class="pulse"/>
+    <text x="66" y="47" class="mono" font-size="11.5" font-weight="600" fill="#15803d" letter-spacing="0.4">FULL-STACK · SYSTEM ARCHITECT</text>
+
+    <!-- Main Title & Handle -->
+    <text x="38" y="110" class="sans" font-size="46" font-weight="800" fill="url(#titleGrad)" letter-spacing="-0.8">Lê Bảo</text>
+    <rect x="198" y="79" width="92" height="28" rx="7" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+    <text x="244" y="97.5" text-anchor="middle" class="mono" font-size="13" font-weight="600" fill="#0284c7">@lebao25</text>
+
+    <!-- Subtitle -->
+    <text x="38" y="144" class="sans" font-size="15" font-weight="500" fill="#334155">Engineering scalable web platforms, real-time payment</text>
+    <text x="38" y="166" class="sans" font-size="15" font-weight="500" fill="#334155">gateways &amp; high-availability cloud infrastructure.</text>
+
+    <!-- Ecosystem Chips -->
+    <rect x="38" y="194" width="114" height="30" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+    <circle cx="54" cy="209" r="4" fill="#0ea5e9"/>
+    <text x="65" y="213.5" class="mono" font-size="12.5" font-weight="600" fill="#0f172a">nappay.vn</text>
+
+    <rect x="162" y="194" width="142" height="30" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+    <circle cx="178" cy="209" r="4" fill="#6366f1"/>
+    <text x="189" y="213.5" class="mono" font-size="12.5" font-weight="600" fill="#0f172a">dichvulight.vn</text>
+
+    <rect x="314" y="194" width="112" height="30" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+    <circle cx="330" cy="209" r="4" fill="#10b981"/>
+    <text x="341" y="213.5" class="mono" font-size="12.5" font-weight="600" fill="#0f172a">ezhost.vn</text>
+
+    <!-- Right Terminal Card (x=562..962, w=400) -->
+    <rect x="562" y="28" width="400" height="204" rx="12" fill="#0f172a" stroke="#30363d" stroke-width="1"/>
+    <rect x="562" y="28" width="400" height="32" rx="12" fill="#1e293b"/>
+    <rect x="562" y="48" width="400" height="12" fill="#1e293b"/>
+    <line x1="562" y1="60" x2="962" y2="60" stroke="#30363d" stroke-width="1"/>
+
+    <circle cx="582" cy="44" r="5" fill="#ff5f56"/>
+    <circle cx="598" cy="44" r="5" fill="#ffbd2e"/>
+    <circle cx="614" cy="44" r="5" fill="#27c93f"/>
+    <text x="762" y="48" text-anchor="middle" class="mono" font-size="11.5" fill="#8b949e">lebao_it@production — zsh</text>
+
+    <text x="582" y="84" class="mono" font-size="12" fill="#38bdf8">$ <tspan fill="#e2e8f0">whoami --stack</tspan></text>
+
+    <text x="594" y="106" class="mono" font-size="11.5" fill="#64748b">core</text>
+    <text x="646" y="106" class="mono" font-size="11.5" fill="#34d399">PHP 8.2+ · Laravel 12 · C# / .NET</text>
+
+    <text x="594" y="126" class="mono" font-size="11.5" fill="#64748b">data</text>
+    <text x="646" y="126" class="mono" font-size="11.5" fill="#f0f6fc">MySQL · MariaDB · Redis · REST API</text>
+
+    <text x="594" y="146" class="mono" font-size="11.5" fill="#64748b">infra</text>
+    <text x="646" y="146" class="mono" font-size="11.5" fill="#f0f6fc">Linux VPS · Nginx · Apache · Docker</text>
+
+    <text x="594" y="166" class="mono" font-size="11.5" fill="#64748b">sec</text>
+    <text x="646" y="166" class="mono" font-size="11.5" fill="#fbbf24">2FA TOTP · Sanctum · Multi-Tenant</text>
+
+    <text x="582" y="196" class="mono" font-size="12" fill="#38bdf8">$ <tspan fill="#e2e8f0">status</tspan></text>
+    <text x="594" y="216" class="mono" font-size="11.5" fill="#4ade80">● ONLINE · Shipping production systems</text>
+    <rect x="862" y="205" width="7" height="13" rx="1" fill="#38bdf8" class="blink"/>
+  </g>
+
+  <rect x="0.5" y="0.5" width="999" height="259" rx="16" stroke="#d0d7de" stroke-width="1"/>
+</svg>

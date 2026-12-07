@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="176" viewBox="0 0 320 176" fill="none">
+  <defs>
+    <clipPath id="cClip_nappay">
+      <rect x="0.5" y="0.5" width="319" height="175" rx="14"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+  <g clip-path="url(#cClip_nappay)">
+    <rect width="320" height="176" fill="#161b22"/>
+    <rect x="0" y="0" width="320" height="3" fill="#0ea5e9"/>
+
+    <rect x="22" y="20" width="40" height="40" rx="10" fill="#0c2d48"/>
+    <g transform="translate(30, 28)">
+      <path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" stroke="#0ea5e9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <text x="74" y="37" class="sans" font-size="17" font-weight="700" fill="#f0f6fc">nappay.vn</text>
+    <text x="74" y="55" class="sans" font-size="12" font-weight="600" fill="#0ea5e9">Payment Gateway &amp; Automation</text>
+    <text x="296" y="38" text-anchor="end" class="sans" font-size="15" font-weight="600" fill="#8b949e">↗</text>
+
+    <line x1="22" y1="74" x2="298" y2="74" stroke="#21262d" stroke-width="1"/>
+
+    <text x="22" y="96" class="sans" font-size="12.5" fill="#c9d1d9">Automated banking reconciliation, VietQR</text>
+    <text x="22" y="114" class="sans" font-size="12.5" fill="#c9d1d9">callbacks &amp; high-speed webhook APIs.</text>
+
+    <rect x="22" y="136" width="93" height="22" rx="6" fill="#1f2937" stroke="#30363d" stroke-width="1"/>
+<text x="68.5" y="150.5" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#c9d1d9">Payment API</text>
+<rect x="122" y="136" width="62" height="22" rx="6" fill="#1f2937" stroke="#30363d" stroke-width="1"/>
+<text x="153.0" y="150.5" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#c9d1d9">VietQR</text>
+<rect x="191" y="136" width="79" height="22" rx="6" fill="#1f2937" stroke="#30363d" stroke-width="1"/>
+<text x="230.5" y="150.5" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#c9d1d9">Real-time</text>
+
+  </g>
+  <rect x="0.5" y="0.5" width="319" height="175" rx="14" stroke="#30363d" stroke-width="1"/>
+</svg>

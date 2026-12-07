@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="56" viewBox="0 0 1000 56" fill="none">
+  <defs>
+    <linearGradient id="fGrad" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <clipPath id="fClip">
+      <rect x="0.5" y="0.5" width="999" height="55" rx="12"/>
+    </clipPath>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+  <g clip-path="url(#fClip)">
+    <rect width="1000" height="56" fill="#ffffff"/>
+    <rect x="0" y="53" width="1000" height="3" fill="url(#fGrad)"/>
+    <text x="500" y="33" text-anchor="middle" class="mono" font-size="12.5" font-weight="600" fill="#59636e">Lê Bảo (@lebao25)  ·  nappay.vn  ·  dichvulight.vn  ·  ezhost.vn</text>
+  </g>
+  <rect x="0.5" y="0.5" width="999" height="55" rx="12" stroke="#d0d7de" stroke-width="1"/>
+</svg>
