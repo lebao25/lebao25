@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="324" height="86" viewBox="0 0 324 86" fill="none">
+  <defs>
+    <linearGradient id="ct_youtube" x1="0" y1="0" x2="324" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF2E4C"/>
+      <stop offset="100%" stop-color="#FF2E4C" stop-opacity="0.18"/>
+    </linearGradient>
+    <radialGradient id="cg_youtube" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF2E4C" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FF2E4C" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cc_youtube">
+      <rect x="0.5" y="0.5" width="323" height="85" rx="14"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+  <g clip-path="url(#cc_youtube)">
+    <rect width="324" height="86" fill="#ffffff"/>
+    <circle cx="305" cy="14" r="76" fill="url(#cg_youtube)"/>
+    <rect x="0" y="0" width="324" height="2.5" fill="url(#ct_youtube)"/>
+
+    <rect x="18" y="20" width="46" height="46" rx="12" fill="#ffe4e6" stroke="#FF2E4C" stroke-opacity="0.38" stroke-width="1"/>
+    <g transform="translate(29, 31)">
+      <rect x="2" y="5" width="20" height="14" rx="4" fill="#FF2E4C"/><path d="M10 9.2L15.5 12L10 14.8V9.2Z" fill="#ffffff"/>
+    </g>
+
+    <text x="78" y="36" class="sans" font-size="13" font-weight="700" fill="#475569">YouTube</text>
+    <text x="78" y="56" class="mono" font-size="16" font-weight="700" fill="#0f172a">@lebao_it</text>
+    <text x="78" y="72" class="sans" font-size="10.8" font-weight="500" fill="#FF2E4C">Tech · Code &amp; Tutorials</text>
+
+    <text x="302" y="48" text-anchor="end" class="sans" font-size="17" font-weight="700" fill="#475569">↗</text>
+  </g>
+  <rect x="0.5" y="0.5" width="323" height="85" rx="14" stroke="#d0d7de" stroke-width="1"/>
+</svg>

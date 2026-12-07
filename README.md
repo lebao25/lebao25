@@ -148,6 +148,35 @@
 
 <br/>
 
+<!-- Direct Contact & Social Channels -->
+<h3 align="center">Connect &amp; Direct Channels</h3>
+
+<p align="center">
+  <a href="https://t.me/lebao_sp" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/contact-telegram-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/contact-telegram-light.svg" />
+      <img src="./assets/contact-telegram-dark.svg" width="32.4%" alt="Telegram @lebao_sp" />
+    </picture>
+  </a>
+  <a href="https://zalo.me/0916333539" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/contact-zalo-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/contact-zalo-light.svg" />
+      <img src="./assets/contact-zalo-dark.svg" width="32.4%" alt="Zalo 0916.333.539" />
+    </picture>
+  </a>
+  <a href="https://www.youtube.com/@lebao_it" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/contact-youtube-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/contact-youtube-light.svg" />
+      <img src="./assets/contact-youtube-dark.svg" width="32.4%" alt="YouTube @lebao_it" />
+    </picture>
+  </a>
+</p>
+
+<br/>
+
 <!-- Luxury Executive Footer -->
 <div align="center">
   <picture>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="324" height="86" viewBox="0 0 324 86" fill="none">
+  <defs>
+    <linearGradient id="ct_telegram" x1="0" y1="0" x2="324" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#26A5E4"/>
+      <stop offset="100%" stop-color="#26A5E4" stop-opacity="0.18"/>
+    </linearGradient>
+    <radialGradient id="cg_telegram" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#26A5E4" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#26A5E4" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cc_telegram">
+      <rect x="0.5" y="0.5" width="323" height="85" rx="14"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+  <g clip-path="url(#cc_telegram)">
+    <rect width="324" height="86" fill="#0e1422"/>
+    <circle cx="305" cy="14" r="76" fill="url(#cg_telegram)"/>
+    <rect x="0" y="0" width="324" height="2.5" fill="url(#ct_telegram)"/>
+
+    <rect x="18" y="20" width="46" height="46" rx="12" fill="#082538" stroke="#26A5E4" stroke-opacity="0.38" stroke-width="1"/>
+    <g transform="translate(29, 31)">
+      <path d="M21.2 4.3L2.9 11.4c-1.2.5-1.2 1.2-.2 1.5l4.7 1.5 10.9-6.9c.5-.3 1-.1.6.2l-8.8 8-.3 4.8c.5 0 .7-.2 1-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.3-.5-1.9-1.8-1.6z" fill="#26A5E4"/>
+    </g>
+
+    <text x="78" y="36" class="sans" font-size="13" font-weight="700" fill="#94a3b8">Telegram</text>
+    <text x="78" y="56" class="mono" font-size="16" font-weight="700" fill="#f8fafc">@lebao_sp</text>
+    <text x="78" y="72" class="sans" font-size="10.8" font-weight="500" fill="#26A5E4">Direct Support &amp; Business</text>
+
+    <text x="302" y="48" text-anchor="end" class="sans" font-size="17" font-weight="700" fill="#94a3b8">↗</text>
+  </g>
+  <rect x="0.5" y="0.5" width="323" height="85" rx="14" stroke="#263248" stroke-width="1"/>
+</svg>
